@@ -1,0 +1,223 @@
+canonical_identifier: bkk:krp/KR6p0090/v1
+canonical_location: https://kanripo.org/bkk/KR6p0090/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 淨土旨訣
+  identifiers:
+    alt_id:
+    - X62n1171
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X62/X62n1171.xml
+    old_id: X62n1171
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6p0090_000.yaml, hash: 'sha256:bc2f9be18bbc1416dce1112573b64c671f4a1a52201ec8de676d5cc6531d2478'}
+  - {seq: 1, filename: KR6p0090_001.yaml, hash: 'sha256:8f961b639670f5fd264a4bff50dc8dd0f0e3551f5bea24906d4e0208588398fb'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6p0090_000.markers.yaml, hash: 'sha256:91cc7af7e56d7255fe1b703e6882cb7a4cfea6e6a6902faa453585072e533b9e'}
+  - {seq: 1, role: markers, filename: assets/KR6p0090_001.markers.yaml, hash: 'sha256:e19c78b7cf9f515f2dae1ac30fa75a925dbbbd70588e897c8aabcec0a1b64c23'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6p0090_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 1171-A 淨土旨訣序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6p0090_X_000-mulu-2
+    span:
+    - front
+    - 453
+    - 453
+  label: 淨土旨訣目次
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0090_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 10012
+  label: 鼓山為霖和尚示修淨土旨訣
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0090_X_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 溫陵龔岸齋居士請示修淨業法語
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0090_X_001-mulu-2
+    span:
+    - body
+    - 1332
+    - 1332
+  label: 答龔岸齋居士淨土八問
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0090_X_001-mulu-3
+    span:
+    - body
+    - 3933
+    - 3933
+  label: 示德彰禪人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0090_X_001-mulu-4
+    span:
+    - body
+    - 4257
+    - 4257
+  label: 溫陵圓行上座請示淨土普說
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0090_X_001-mulu-5
+    span:
+    - body
+    - 5470
+    - 5470
+  label: 示惟祥上人
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0090_X_001-mulu-6
+    span:
+    - body
+    - 5764
+    - 5764
+  label: 示王蓮實道者
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0090_X_001-mulu-7
+    span:
+    - body
+    - 5985
+    - 5985
+  label: 普勸念佛文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0090_X_001-mulu-8
+    span:
+    - body
+    - 6897
+    - 6897
+  label: 普勸念佛放生文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0090_X_001-mulu-9
+    span:
+    - body
+    - 7577
+    - 7577
+  label: 重刻龍舒居士淨土文序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0090_X_001-mulu-10
+    span:
+    - body
+    - 8029
+    - 8029
+  label: 重刻天如禪師淨土或問序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0090_X_001-mulu-11
+    span:
+    - body
+    - 8540
+    - 8540
+  label: 答張確菴太史書
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0090_X_001-mulu-12
+    span:
+    - body
+    - 8739
+    - 8739
+  label: 唐善導和尚勸念佛偈
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0090_X_001-mulu-13
+    span:
+    - body
+    - 8796
+    - 8796
+  label: 演善導和尚普勸念佛偈八句句各一首
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0090_X_001-mulu-14
+    span:
+    - body
+    - 9196
+    - 9196
+  label: 念佛偈
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0090_X_001-mulu-15
+    span:
+    - body
+    - 9799
+    - 9799
+  label: 西方三聖贊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6p0090_X_001-mulu-16
+    span:
+    - body
+    - 9888
+    - 9888
+  label: 阿彌陀佛贊
+  type: mulu
+  level: 1
+hash: sha256:58c190c1852c38c8cd43e131d3c3c9a9114ab339bcce97e2e88f33b30eff7370
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
