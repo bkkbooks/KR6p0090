@@ -21,17 +21,17 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6p0090_000.yaml, hash: 'sha256:4735b2a97ac8a8497709ab98ffaa7e2b3ad0d69168d98d9006d4e01e39dd0344'}
+  - {seq: 0, filename: KR6p0090_000.yaml, hash: 'sha256:75bf27ba603f5251e97e5111dc931b38e6f83edc70e803603fce3b65260c6d3a'}
   - {seq: 1, filename: KR6p0090_001.yaml, hash: 'sha256:3b8e896944c6f214c547f8264cbde7f77935b3a7e2790dea3d18f7dea26772f8'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6p0090_000.markers.yaml, hash: 'sha256:4af1e975268ee29a2fbca05c7bf27e54749064a1130ef49ef224a7dfe5e6d824'}
+  - {seq: 0, role: markers, filename: assets/KR6p0090_000.markers.yaml, hash: 'sha256:d9dcb8b218cea1a54cc73c681b0d31825d541662fd83d7d1c296c06f40bcb552'}
   - {seq: 1, role: markers, filename: assets/KR6p0090_001.markers.yaml, hash: 'sha256:065625a637481d01b03b3c31f276c0963bf1c08c039598c9510f1872f544dfb1'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6p0090_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1171-A 淨土旨訣序
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6p0090_X_000-mulu-2
     span:
-    - front
+    - body
     - 453
     - 453
   label: 淨土旨訣目次
@@ -217,7 +217,7 @@ table_of_contents:
   label: 阿彌陀佛贊
   type: mulu
   level: 1
-hash: sha256:423373fcd1d61951ca0f297edb82191839d9d3a744a9116894793b79d2cd84c6
+hash: sha256:9ee21a1f246be36a3ff07682494a3176686a7d9536403c48b3df5267e9b20a9c
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
